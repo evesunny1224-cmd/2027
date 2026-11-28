@@ -1,0 +1,1969 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 봄 워크숍 '함께 걷는 하루' | 온담컴퍼니</title>
+    <meta
+      name="description"
+      content="온담컴퍼니 경영지원팀이 주최하는 2027 봄 워크숍 '함께 걷는 하루' 사내 행사 안내 페이지입니다."
+    />
+    <meta property="og:title" content="2027 봄 워크숍 '함께 걷는 하루' | 온담컴퍼니" />
+    <meta
+      property="og:description"
+      content="온담컴퍼니 경영지원팀이 주최하는 2027 봄 워크숍 '함께 걷는 하루' 사내 행사 안내 페이지입니다."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <style>
+      :root {
+        /* 기본값: 본문 분석 전 초기값 (로드 직후 스크립트가 본문 기반 최적 팔레트를 자동 적용) */
+        --bg-canvas: #f3f6ef;
+        --bg-surface: #ffffff;
+        --bg-tint: #e4ece0;
+        --text-ink: #1c2b23;
+        --text-sub: #3b4f44;
+        --accent-heading: #1e6b4e;
+        --accent-warm: #c76747;
+        --btn-bg: #1e7a74;
+        --btn-hover: #17625d;
+        --btn-ledge: #114743;
+        --btn-text: #ffffff;
+        --border-edge: rgba(28, 43, 35, 0.16);
+        --surface-ledge: #cfd9ca;
+        --shadow-ambient: rgba(20, 34, 27, 0.11);
+        --title-extrude: #d6dfd1;
+        --header-bg: rgba(243, 246, 239, 0.92);
+        --header-height: 64px;
+        --container-max: 1240px;
+        --radius-3d: 14px;
+        --radius-sm: 10px;
+        --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg-canvas);
+        background-image:
+          radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.65) 0%, transparent 45%),
+          linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(0, 0, 0, 0.02) 100%);
+        color: var(--text-ink);
+        font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Nanum Gothic", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        word-break: keep-all;
+        overflow-wrap: break-word;
+        transition: background-color 240ms var(--ease-settle), color 240ms var(--ease-settle);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font-family: inherit;
+        cursor: pointer;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--accent-heading);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 8px;
+        z-index: 100;
+        background: var(--btn-bg);
+        color: var(--btn-text);
+        padding: 10px 18px;
+        border-radius: var(--radius-sm);
+        box-shadow: 0 4px 0 var(--btn-ledge);
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .skip-link:focus {
+        left: 16px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin: 0 auto;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      /* 3D 반입체 공통 표면·버튼 클래스 */
+      .surface-3d {
+        background: linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-canvas) 100%);
+        border: 1.5px solid var(--border-edge);
+        border-radius: var(--radius-3d);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.92),
+          inset 0 -2px 0 rgba(0, 0, 0, 0.04),
+          0 6px 0 var(--surface-ledge),
+          0 16px 28px -8px var(--shadow-ambient);
+        transition: transform 180ms var(--ease-settle), box-shadow 180ms var(--ease-settle), background-color 240ms var(--ease-settle);
+      }
+
+      .btn-3d {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(180deg, var(--btn-bg) 0%, var(--btn-hover) 100%);
+        color: var(--btn-text);
+        border: 1.5px solid rgba(0, 0, 0, 0.18);
+        border-radius: var(--radius-sm);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.28),
+          0 5px 0 var(--btn-ledge),
+          0 10px 18px -6px var(--shadow-ambient);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: transform 140ms var(--ease-settle), box-shadow 140ms var(--ease-settle), filter 160ms var(--ease-settle);
+      }
+
+      .btn-3d:hover {
+        filter: brightness(1.06);
+        transform: translateY(-1px);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.34),
+          0 6px 0 var(--btn-ledge),
+          0 14px 22px -6px var(--shadow-ambient);
+      }
+
+      .btn-3d:active {
+        transform: translateY(4px);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.2),
+          0 1px 0 var(--btn-ledge),
+          0 3px 8px -4px var(--shadow-ambient);
+      }
+
+      /* 상단 고정 메뉴: 3구역 구조 */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        height: var(--header-height);
+        background-color: var(--header-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1.5px solid var(--border-edge);
+        box-shadow: 0 4px 12px -4px var(--shadow-ambient);
+      }
+
+      .header-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand-mark {
+        font-size: 18px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: var(--text-ink);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 8px 0;
+      }
+
+      .site-nav {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-sub);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 10px 2px;
+        transition: color 160ms var(--ease-settle);
+      }
+
+      .nav-link:hover,
+      .nav-link[aria-current="true"] {
+        color: var(--accent-heading);
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 6px;
+        height: 3px;
+        background-color: var(--accent-heading);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 160ms var(--ease-settle);
+      }
+
+      .nav-link:hover::after,
+      .nav-link[aria-current="true"]::after {
+        transform: scaleX(1);
+      }
+
+      .header-cta {
+        padding: 8px 18px;
+        min-height: 40px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        min-width: 56px;
+        min-height: 42px;
+        padding: 0 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .mobile-drawer {
+        display: none;
+        background-color: var(--bg-surface);
+        border-bottom: 1.5px solid var(--border-edge);
+        box-shadow: 0 8px 20px var(--shadow-ambient);
+      }
+
+      .mobile-drawer.is-open {
+        display: block;
+      }
+
+      .mobile-drawer-inner {
+        display: flex;
+        flex-direction: column;
+        padding: 8px 24px 16px;
+      }
+
+      .mobile-nav-link {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 10px 4px;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-ink);
+        border-bottom: 1px solid var(--border-edge);
+      }
+
+      .mobile-nav-link:last-child {
+        border-bottom: none;
+      }
+
+      .mobile-nav-link[aria-current="true"] {
+        color: var(--accent-heading);
+      }
+
+      /* 섹션 공통 */
+      section {
+        scroll-margin-top: calc(var(--header-height) + 14px);
+      }
+
+      .section-block {
+        padding-top: 64px;
+        padding-bottom: 64px;
+        border-top: 1px solid var(--border-edge);
+      }
+
+      .section-header {
+        margin-bottom: 28px;
+      }
+
+      .section-index {
+        display: block;
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--accent-warm);
+        margin-bottom: 6px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .section-title {
+        margin: 0;
+        font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+        font-weight: 800;
+        line-height: 1.25;
+        letter-spacing: -0.025em;
+        color: var(--accent-heading);
+        text-shadow:
+          0 1px 0 rgba(255, 255, 255, 0.92),
+          0 6px 16px rgba(20, 34, 27, 0.07);
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        text-wrap: balance;
+      }
+
+      /* 1. 첫 화면 - 3D 반입체 포스터 */
+      .hero-section {
+        padding-top: 40px;
+        padding-bottom: 56px;
+      }
+
+      .hero-poster-head {
+        padding: 34px 36px;
+        margin-bottom: 28px;
+      }
+
+      .hero-meta-line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-sub);
+        margin-bottom: 16px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--border-edge);
+      }
+
+      .meta-sep {
+        color: var(--accent-warm);
+        font-weight: 900;
+      }
+
+      .hero-title {
+        margin: 0;
+        width: 100%;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        text-wrap: balance;
+      }
+
+      .hero-title-sub {
+        display: block;
+        font-size: clamp(1.125rem, 2vw, 1.75rem);
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 0.02em;
+        color: var(--text-sub);
+        margin-bottom: 10px;
+      }
+
+      .hero-title-main {
+        display: block;
+        font-size: clamp(2.25rem, 5.6vw, 4.5rem);
+        font-weight: 800;
+        line-height: 1.18;
+        letter-spacing: -0.025em;
+        color: var(--accent-heading);
+        text-shadow:
+          0 1px 0 rgba(255, 255, 255, 0.94),
+          0 8px 22px rgba(20, 34, 27, 0.09);
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 28px;
+        align-items: stretch;
+      }
+
+      .hero-content {
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .hero-lead {
+        margin: 0 0 24px;
+        font-size: clamp(1.2rem, 2vw, 1.625rem);
+        font-weight: 700;
+        line-height: 1.48;
+        color: var(--text-ink);
+        max-width: 38ch;
+      }
+
+      .hero-facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding: 20px;
+        margin-bottom: 28px;
+        background-color: var(--bg-tint);
+        border: 1px solid var(--border-edge);
+        border-radius: var(--radius-sm);
+        box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+      }
+
+      .fact-item-label {
+        display: block;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--accent-warm);
+        margin-bottom: 4px;
+      }
+
+      .fact-item-value {
+        display: block;
+        font-size: clamp(1rem, 1.4vw, 1.25rem);
+        font-weight: 800;
+        line-height: 1.38;
+        color: var(--text-ink);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        min-height: 50px;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .hero-visual {
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .hero-illustration {
+        width: 100%;
+        height: 100%;
+        min-height: 270px;
+        display: block;
+      }
+
+      .hero-visual-caption {
+        padding: 14px 20px;
+        border-top: 1px solid var(--border-edge);
+        background-color: var(--bg-tint);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text-ink);
+      }
+
+      /* 본문 분석 자동 색상 추천 섹션 (3D 반입체 스와치 제시) */
+      .palette-section {
+        padding-top: 28px;
+        padding-bottom: 56px;
+      }
+
+      .palette-panel {
+        padding: 28px 32px;
+      }
+
+      .palette-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 20px;
+        padding-bottom: 20px;
+        margin-bottom: 22px;
+        border-bottom: 1px solid var(--border-edge);
+      }
+
+      .palette-heading {
+        margin: 0 0 6px;
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--accent-heading);
+      }
+
+      .palette-desc {
+        margin: 0;
+        font-size: 16px;
+        color: var(--text-sub);
+      }
+
+      .palette-keywords {
+        margin-top: 8px;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text-ink);
+      }
+
+      .palette-switcher {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .palette-choice-btn {
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 15px;
+        font-weight: 700;
+        border-radius: var(--radius-sm);
+        border: 1.5px solid var(--border-edge);
+        background: linear-gradient(180deg, var(--bg-surface) 0%, var(--bg-tint) 100%);
+        color: var(--text-ink);
+        box-shadow: 0 4px 0 var(--surface-ledge);
+        transition: transform 140ms var(--ease-settle), box-shadow 140ms var(--ease-settle), background 160ms var(--ease-settle);
+      }
+
+      .palette-choice-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 5px 0 var(--surface-ledge);
+      }
+
+      .palette-choice-btn.is-active {
+        background: linear-gradient(180deg, var(--btn-bg) 0%, var(--btn-hover) 100%);
+        color: var(--btn-text);
+        border-color: rgba(0, 0, 0, 0.2);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.28),
+          0 4px 0 var(--btn-ledge);
+      }
+
+      .swatch-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .swatch-cube {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 16px;
+        background-color: var(--bg-surface);
+        border: 1.5px solid var(--border-edge);
+        border-radius: var(--radius-sm);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.9),
+          0 4px 0 var(--surface-ledge);
+      }
+
+      .swatch-chip-3d {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        border-radius: 9px;
+        border: 1.5px solid rgba(0, 0, 0, 0.18);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.35),
+          0 4px 0 rgba(0, 0, 0, 0.22);
+      }
+
+      .swatch-role {
+        display: block;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--text-sub);
+      }
+
+      .swatch-hex {
+        display: block;
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--text-ink);
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* 2. 행사 소개 */
+      .about-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+        gap: 36px;
+        align-items: start;
+      }
+
+      .about-prose {
+        padding: 36px 32px;
+      }
+
+      .about-prose p {
+        margin: 0;
+        font-size: clamp(1.0625rem, 1.45vw, 1.25rem);
+        font-weight: 500;
+        line-height: 1.78;
+        color: var(--text-ink);
+      }
+
+      /* 3. 핵심 정보 */
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .info-card {
+        min-width: 0;
+        padding: 28px 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .info-card:hover {
+        transform: translateY(-2px);
+      }
+
+      .info-label {
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--accent-warm);
+      }
+
+      .info-value {
+        margin: 0;
+        font-size: clamp(1.125rem, 1.7vw, 1.45rem);
+        font-weight: 800;
+        line-height: 1.4;
+        color: var(--text-ink);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .info-toolbar {
+        margin-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 24px;
+        background-color: var(--bg-tint);
+        border: 1.5px solid var(--border-edge);
+        border-radius: var(--radius-3d);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.65),
+          0 5px 0 var(--surface-ledge);
+      }
+
+      .info-host-note {
+        font-size: 17px;
+        font-weight: 500;
+        color: var(--text-ink);
+      }
+
+      .info-host-note strong {
+        font-weight: 800;
+        color: var(--text-ink);
+      }
+
+      .copy-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .copy-btn {
+        min-height: 46px;
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .copy-feedback {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--accent-heading);
+        min-height: 24px;
+      }
+
+      /* 4. 하루 일정 */
+      .schedule-wrap {
+        overflow: hidden;
+      }
+
+      .schedule-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+      }
+
+      .schedule-table thead th {
+        padding: 18px 28px;
+        background-color: var(--bg-tint);
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--accent-warm);
+        border-bottom: 1.5px solid var(--border-edge);
+      }
+
+      .schedule-table tbody td {
+        padding: 18px 28px;
+        font-size: 17px;
+        border-bottom: 1px solid var(--border-edge);
+      }
+
+      .schedule-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .schedule-time {
+        width: 160px;
+        font-weight: 800;
+        color: var(--accent-heading);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
+      .schedule-content {
+        font-weight: 600;
+        color: var(--text-ink);
+      }
+
+      /* 5. 오시는 곳 */
+      .location-card {
+        padding: 36px 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .location-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .location-actions {
+        padding-top: 20px;
+        border-top: 1px solid var(--border-edge);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .map-btn {
+        min-height: 48px;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      /* 6. 챙겨 오세요 */
+      .packing-card {
+        padding: 32px;
+      }
+
+      .packing-status-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--border-edge);
+      }
+
+      .packing-guide {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text-sub);
+      }
+
+      .packing-count {
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--accent-heading);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .packing-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .packing-item-label {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 58px;
+        padding: 14px 18px;
+        background-color: var(--bg-surface);
+        border: 1.5px solid var(--border-edge);
+        border-radius: var(--radius-sm);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.9),
+          0 4px 0 var(--surface-ledge);
+        cursor: pointer;
+        user-select: none;
+        transition: transform 140ms var(--ease-settle), box-shadow 140ms var(--ease-settle), background-color 160ms var(--ease-settle);
+      }
+
+      .packing-item-label:hover {
+        transform: translateY(-1px);
+        box-shadow:
+          inset 0 2px 0 rgba(255, 255, 255, 0.95),
+          0 5px 0 var(--surface-ledge);
+      }
+
+      .packing-item-label.is-checked {
+        background-color: var(--bg-tint);
+        box-shadow:
+          inset 0 2px 4px rgba(0, 0, 0, 0.06),
+          0 2px 0 var(--surface-ledge);
+        transform: translateY(2px);
+      }
+
+      .packing-checkbox {
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+      }
+
+      .packing-box-3d {
+        width: 26px;
+        height: 26px;
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--bg-canvas);
+        border: 1.5px solid var(--border-edge);
+        border-radius: 7px;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.85),
+          0 2px 0 var(--surface-ledge);
+        transition: background-color 150ms var(--ease-settle), border-color 150ms var(--ease-settle);
+      }
+
+      .packing-checkbox:focus-visible + .packing-box-3d {
+        outline: 3px solid var(--accent-heading);
+        outline-offset: 2px;
+      }
+
+      .packing-item-label.is-checked .packing-box-3d {
+        background: linear-gradient(180deg, var(--btn-bg) 0%, var(--btn-hover) 100%);
+        border-color: rgba(0, 0, 0, 0.2);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.3),
+          0 2px 0 var(--btn-ledge);
+      }
+
+      .packing-check-icon {
+        width: 15px;
+        height: 15px;
+        opacity: 0;
+        transform: scale(0.75);
+        transition: opacity 150ms var(--ease-settle), transform 150ms var(--ease-settle);
+      }
+
+      .packing-item-label.is-checked .packing-check-icon {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      .packing-item-text {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--text-ink);
+        transition: color 150ms var(--ease-settle);
+      }
+
+      .packing-item-label.is-checked .packing-item-text {
+        color: var(--text-sub);
+        text-decoration: line-through;
+        text-decoration-thickness: 2px;
+      }
+
+      /* 7. 신청 */
+      .apply-card {
+        padding: 36px 32px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .apply-btn {
+        min-height: 52px;
+        padding: 12px 26px;
+        font-size: 17px;
+        font-weight: 700;
+      }
+
+      /* 8. 문의 */
+      .contact-card {
+        padding: 36px 32px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .contact-item-label {
+        display: block;
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--accent-warm);
+        margin-bottom: 8px;
+      }
+
+      .contact-item-value {
+        margin: 0;
+        font-size: clamp(1.2rem, 1.7vw, 1.45rem);
+        font-weight: 800;
+        color: var(--text-ink);
+      }
+
+      .contact-item-value.is-undecided {
+        color: var(--text-sub);
+      }
+
+      .undecided-mark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2px 10px;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.45;
+        color: var(--text-sub);
+        background-color: var(--bg-tint);
+        border: 1.5px solid var(--border-edge);
+        border-radius: 6px;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.72),
+          0 2px 0 var(--surface-ledge);
+        vertical-align: middle;
+        white-space: nowrap;
+      }
+
+      .contact-note {
+        grid-column: 1 / -1;
+        margin: 0;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-edge);
+        font-size: 17px;
+        font-weight: 500;
+        color: var(--text-ink);
+      }
+
+      /* 바닥글 */
+      .site-footer {
+        border-top: 1.5px solid var(--border-edge);
+        padding: 32px 0 40px;
+        background-color: var(--bg-tint);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .footer-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text-ink);
+      }
+
+      .footer-notice {
+        font-weight: 800;
+        color: var(--accent-heading);
+      }
+
+      .top-link {
+        min-height: 44px;
+        padding: 10px 18px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      /* 반응형 */
+      @media (max-width: 960px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .about-layout {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+        .swatch-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 860px) {
+        .site-nav,
+        .header-cta {
+          display: none;
+        }
+        .mobile-menu-btn {
+          display: inline-flex;
+        }
+      }
+
+      @media (max-width: 780px) {
+        .container {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .mobile-drawer-inner {
+          padding: 8px 16px 16px;
+        }
+        .hero-section {
+          padding-top: 24px;
+          padding-bottom: 40px;
+        }
+        .hero-poster-head,
+        .hero-content,
+        .palette-panel,
+        .about-prose,
+        .location-card,
+        .packing-card,
+        .apply-card,
+        .contact-card {
+          padding: 22px 18px;
+        }
+        .section-block {
+          padding-top: 48px;
+          padding-bottom: 48px;
+        }
+        .hero-facts {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+        .packing-list,
+        .location-grid,
+        .contact-card {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+        .schedule-table thead th,
+        .schedule-table tbody td {
+          padding: 15px 18px;
+        }
+        .schedule-time {
+          width: 96px;
+        }
+        .info-grid {
+          gap: 8px;
+        }
+        .info-card {
+          padding: 16px 10px;
+          gap: 10px;
+        }
+        .info-label {
+          font-size: 15px;
+        }
+        .info-value {
+          font-size: clamp(15px, 3.8vw, 18px);
+          line-height: 1.35;
+        }
+        .info-toolbar {
+          padding: 18px 16px;
+        }
+        .swatch-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand-mark">온담컴퍼니</a>
+
+        <nav class="site-nav" aria-label="주요 메뉴">
+          <a href="#hero" class="nav-link" data-nav="hero" aria-current="true">첫 화면</a>
+          <a href="#about" class="nav-link" data-nav="about">행사 소개</a>
+          <a href="#info" class="nav-link" data-nav="info">핵심 정보</a>
+          <a href="#schedule" class="nav-link" data-nav="schedule">일정</a>
+          <a href="#location" class="nav-link" data-nav="location">장소</a>
+          <a href="#packing" class="nav-link" data-nav="packing">준비물</a>
+          <a href="#contact" class="nav-link" data-nav="contact">문의</a>
+        </nav>
+
+        <a href="#info" class="btn-3d header-cta">핵심 정보 보기</a>
+
+        <button
+          type="button"
+          class="btn-3d mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="메뉴 열기"
+        >
+          메뉴
+        </button>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer">
+        <nav class="mobile-drawer-inner" aria-label="모바일 메뉴">
+          <a href="#hero" class="mobile-nav-link" data-nav="hero" aria-current="true">첫 화면</a>
+          <a href="#about" class="mobile-nav-link" data-nav="about">행사 소개</a>
+          <a href="#info" class="mobile-nav-link" data-nav="info">핵심 정보</a>
+          <a href="#schedule" class="mobile-nav-link" data-nav="schedule">일정</a>
+          <a href="#location" class="mobile-nav-link" data-nav="location">장소</a>
+          <a href="#packing" class="mobile-nav-link" data-nav="packing">준비물</a>
+          <a href="#contact" class="mobile-nav-link" data-nav="contact">문의</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. 첫 화면 -->
+      <section id="hero" class="hero-section">
+        <div class="container">
+          <div class="surface-3d hero-poster-head">
+            <div class="hero-meta-line">
+              <span>온담컴퍼니 경영지원팀 주최</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>온담컴퍼니 전 직원 대상</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-title-sub">2027 봄 워크숍</span>
+              <span class="hero-title-main">'함께 걷는 하루'</span>
+            </h1>
+          </div>
+
+          <div class="hero-grid">
+            <div class="surface-3d hero-content">
+              <p class="hero-lead">
+                봄날, 지역민들과 나란히 걷는 하루
+              </p>
+
+              <div class="hero-facts">
+                <div>
+                  <span class="fact-item-label">날짜 및 시간</span>
+                  <span class="fact-item-value">2027년 4월 16일(금) 09:30~16:00</span>
+                </div>
+                <div>
+                  <span class="fact-item-label">장소</span>
+                  <span class="fact-item-value">부산화명생태공원</span>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a
+                  href="https://script.google.com/home/projects/1KEFf6URJBc7niRSeRRzJ-WeXsGaevuDOF-dBC0CuMwwKPaUszKR7O_pf/edit"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-3d btn-primary"
+                >
+                  참석 신청하기
+                </a>
+                <a href="#info" class="btn-3d btn-secondary">핵심 정보 확인하기</a>
+                <a href="#contact" class="btn-3d btn-secondary">문의 안내</a>
+              </div>
+            </div>
+
+            <div class="surface-3d hero-visual">
+              <svg
+                class="hero-illustration"
+                viewBox="0 0 480 340"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="부산화명생태공원 산책로와 봄 햇살을 3D 반입체 스타일로 표현한 일러스트"
+              >
+                <defs>
+                  <filter id="reliefShadow" x="-10%" y="-10%" width="120%" height="130%">
+                    <feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#14221B" flood-opacity="0.22" />
+                  </filter>
+                  <linearGradient id="sky3d" x1="240" y1="0" x2="240" y2="210" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="var(--bg-tint)" stop-opacity="0.95" />
+                  </linearGradient>
+                </defs>
+
+                <rect width="480" height="340" fill="var(--bg-canvas)" />
+                <rect width="480" height="220" fill="url(#sky3d)" />
+
+                <!-- 3D 반입체 봄 햇살 디스크 -->
+                <g filter="url(#reliefShadow)">
+                  <circle cx="372" cy="84" r="42" fill="var(--accent-warm)" />
+                  <circle cx="372" cy="84" r="32" fill="#FFFFFF" fill-opacity="0.18" />
+                </g>
+
+                <!-- 3D 입체 원경 능선 -->
+                <path d="M0 182L108 134L212 168L318 122L420 158L480 142V208H0V182Z" fill="var(--bg-tint)" filter="url(#reliefShadow)" />
+
+                <!-- 수변 강물 레이어 -->
+                <rect y="196" width="480" height="68" fill="var(--btn-bg)" filter="url(#reliefShadow)" />
+                <rect y="196" width="480" height="4" fill="#FFFFFF" fill-opacity="0.3" />
+                <line x1="56" y1="224" x2="176" y2="224" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7" />
+                <line x1="256" y1="240" x2="410" y2="240" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-opacity="0.55" />
+
+                <!-- 3D 반입체 산책로 지형 -->
+                <g filter="url(#reliefShadow)">
+                  <path d="M0 256H480V340H0V256Z" fill="var(--accent-heading)" />
+                  <rect y="256" width="480" height="5" fill="#FFFFFF" fill-opacity="0.25" />
+                  <polygon points="72,340 218,256 296,256 196,340" fill="var(--bg-surface)" />
+                  <polygon points="196,340 296,256 306,256 212,340" fill="var(--surface-ledge)" />
+                </g>
+
+                <!-- 3D 입체 나무 조형 -->
+                <g filter="url(#reliefShadow)">
+                  <rect x="65" y="172" width="7" height="84" rx="3.5" fill="var(--text-ink)" />
+                  <circle cx="68.5" cy="148" r="29" fill="var(--accent-heading)" />
+                  <circle cx="62" cy="141" r="18" fill="#FFFFFF" fill-opacity="0.16" />
+
+                  <rect x="116" y="196" width="6" height="60" rx="3" fill="var(--text-ink)" />
+                  <circle cx="119" cy="176" r="21" fill="var(--accent-warm)" />
+                  <circle cx="114" cy="170" r="12" fill="#FFFFFF" fill-opacity="0.2" />
+                </g>
+              </svg>
+              <div class="hero-visual-caption">
+                <span>2027. 04. 16.(금)</span>
+                <span>부산화명생태공원</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 본문 내용 분석 기반 자동 색상 추천 (3D 반입체 팔레트 제시) -->
+      <section class="palette-section" aria-label="본문 내용 기반 자동 색상 추천">
+        <div class="container">
+          <div class="surface-3d palette-panel">
+            <div class="palette-top">
+              <div>
+                <h2 class="palette-heading" id="palette-reco-title">본문 분석 맞춤 색상 추천</h2>
+                <p class="palette-desc" id="palette-reco-reason">
+                  본문 내용을 분석해 가장 어울리는 3D 반입체 색상 조합을 자동으로 추천했습니다.
+                </p>
+                <div class="palette-keywords" id="palette-keywords"></div>
+              </div>
+
+              <div class="palette-switcher" id="palette-switcher" role="group" aria-label="추천 색상 테마 선택"></div>
+            </div>
+
+            <div class="swatch-grid" id="swatch-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 행사 소개 -->
+      <section id="about" class="section-block">
+        <div class="container about-layout">
+          <div class="section-header">
+            <span class="section-index">01</span>
+            <h2 class="section-title">행사 소개</h2>
+          </div>
+
+          <div class="surface-3d about-prose">
+            <p>
+              2027 봄 워크숍 '함께 걷는 하루'는 온담컴퍼니 전 직원이 일상 업무 공간을 벗어나 함께 소통하고 재충전하기 위해 마련한 자리입니다. 부산화명생태공원의 봄 풍경 속에서 천천히 발걸음을 맞추며 동료들과 건강한 유대감을 나누고자 합니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 핵심 정보 -->
+      <section id="info" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">02</span>
+            <h2 class="section-title">핵심 정보</h2>
+          </div>
+
+          <div class="info-grid">
+            <article class="surface-3d info-card">
+              <span class="info-label">일시</span>
+              <p class="info-value">2027년 4월 16일(금)<br />09:30~16:00</p>
+            </article>
+
+            <article class="surface-3d info-card">
+              <span class="info-label">장소</span>
+              <p class="info-value">부산화명생태공원</p>
+            </article>
+
+            <article class="surface-3d info-card">
+              <span class="info-label">대상</span>
+              <p class="info-value">온담컴퍼니 전 직원</p>
+            </article>
+          </div>
+
+          <div class="info-toolbar">
+            <div class="info-host-note">
+              주최 부서: <strong>온담컴퍼니 경영지원팀</strong>
+            </div>
+
+            <div class="copy-row">
+              <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+              <button type="button" id="copy-info-btn" class="btn-3d copy-btn">
+                핵심 정보 복사하기
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 하루 일정 -->
+      <section id="schedule" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">03</span>
+            <h2 class="section-title">하루 일정</h2>
+          </div>
+
+          <div class="surface-3d schedule-wrap">
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th scope="col">시간</th>
+                  <th scope="col">내용</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="schedule-time">09:30</td>
+                  <td class="schedule-content">집결, 출석 확인</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">10:00</td>
+                  <td class="schedule-content">여는 말씀</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">10:30</td>
+                  <td class="schedule-content">팀별 걷기 미션</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">12:00</td>
+                  <td class="schedule-content">점심 (장소 <span class="undecided-mark">미정</span>)</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">13:30</td>
+                  <td class="schedule-content">팀 대화 '올해 우리 팀'</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">15:00</td>
+                  <td class="schedule-content">사진 촬영, 정리</td>
+                </tr>
+                <tr>
+                  <td class="schedule-time">16:00</td>
+                  <td class="schedule-content">해산</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 오시는 곳 -->
+      <section id="location" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">04</span>
+            <h2 class="section-title">오시는 곳</h2>
+          </div>
+
+          <div class="surface-3d location-card">
+            <div class="location-grid">
+              <div>
+                <span class="contact-item-label">장소</span>
+                <p class="contact-item-value">화명생태공원</p>
+              </div>
+
+              <div>
+                <span class="contact-item-label">우천 시 안내</span>
+                <p class="contact-item-value"><span class="undecided-mark">미정</span></p>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=화명생태공원"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-3d map-btn"
+              >
+                지도에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 챙겨 오세요 -->
+      <section id="packing" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">05</span>
+            <h2 class="section-title">챙겨 오세요</h2>
+          </div>
+
+          <div class="surface-3d packing-card">
+            <div class="packing-status-bar">
+              <p class="packing-guide">항목을 눌러 준비 여부를 표시할 수 있습니다.</p>
+              <span class="packing-count" id="packing-count" aria-live="polite">0 / 4 확인</span>
+            </div>
+
+            <ul class="packing-list" id="packing-list">
+              <li>
+                <label class="packing-item-label">
+                  <input type="checkbox" class="packing-checkbox" data-packing-id="shoes" />
+                  <span class="packing-box-3d" aria-hidden="true">
+                    <svg class="packing-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="packing-item-text">편한 운동화</span>
+                </label>
+              </li>
+              <li>
+                <label class="packing-item-label">
+                  <input type="checkbox" class="packing-checkbox" data-packing-id="bottle" />
+                  <span class="packing-box-3d" aria-hidden="true">
+                    <svg class="packing-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="packing-item-text">개인 물병</span>
+                </label>
+              </li>
+              <li>
+                <label class="packing-item-label">
+                  <input type="checkbox" class="packing-checkbox" data-packing-id="jacket" />
+                  <span class="packing-box-3d" aria-hidden="true">
+                    <svg class="packing-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="packing-item-text">가벼운 겉옷</span>
+                </label>
+              </li>
+              <li>
+                <label class="packing-item-label">
+                  <input type="checkbox" class="packing-checkbox" data-packing-id="idcard" />
+                  <span class="packing-box-3d" aria-hidden="true">
+                    <svg class="packing-check-icon" viewBox="0 0 16 16" fill="none">
+                      <path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="packing-item-text">사원증</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. 신청 -->
+      <section id="apply" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">06</span>
+            <h2 class="section-title">신청</h2>
+          </div>
+
+          <div class="surface-3d apply-card">
+            <div>
+              <span class="contact-item-label">신청 마감</span>
+              <p class="contact-item-value">4월 2일(금)</p>
+            </div>
+
+            <a
+              href="https://script.google.com/home/projects/1KEFf6URJBc7niRSeRRzJ-WeXsGaevuDOF-dBC0CuMwwKPaUszKR7O_pf/edit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-3d apply-btn"
+            >
+              참석 신청하기
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. 문의 -->
+      <section id="contact" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-index">07</span>
+            <h2 class="section-title">문의</h2>
+          </div>
+
+          <div class="surface-3d contact-card">
+            <div>
+              <span class="contact-item-label">담당 부서</span>
+              <p class="contact-item-value">온담컴퍼니 경영지원팀</p>
+            </div>
+
+            <div>
+              <span class="contact-item-label">연락처</span>
+              <p class="contact-item-value"><span class="undecided-mark">미정</span></p>
+            </div>
+
+            <p class="contact-note">
+              담당 부서는 온담컴퍼니 경영지원팀이며, 연락처는 현재 미정입니다.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-meta">
+          <span>온담컴퍼니 경영지원팀</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="footer-notice">교육용 가상 행사입니다</span>
+        </div>
+
+        <a href="#hero" class="btn-3d top-link">맨 위로 이동</a>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        /* 1. 본문 내용 자동 분석 및 어울리는 3D 반입체 색상 추천 */
+        var contentIds = ["hero", "about", "info", "schedule", "location", "packing", "apply", "contact"];
+        var analyzedText = contentIds
+          .map(function (id) {
+            var el = document.getElementById(id);
+            return el ? el.textContent : "";
+          })
+          .join(" ");
+
+        var palettePresets = [
+          {
+            id: "eco-spring",
+            name: "화명 봄빛 그린",
+            keywords: ["부산화명생태공원", "봄", "봄날", "풍경", "건강한"],
+            reason: "생태공원과 봄 산책 내용을 바탕으로 숲 녹색과 햇살 아이보리 조합을 1순위로 추천했습니다.",
+            vars: {
+              "--bg-canvas": "#f3f6ef",
+              "--bg-surface": "#ffffff",
+              "--bg-tint": "#e4ece0",
+              "--text-ink": "#1c2b23",
+              "--text-sub": "#3b4f44",
+              "--accent-heading": "#1e6b4e",
+              "--accent-warm": "#c76747",
+              "--btn-bg": "#1e7a74",
+              "--btn-hover": "#17625d",
+              "--btn-ledge": "#114743",
+              "--btn-text": "#ffffff",
+              "--border-edge": "rgba(28, 43, 35, 0.16)",
+              "--surface-ledge": "#cfd9ca",
+              "--shadow-ambient": "rgba(20, 34, 27, 0.11)",
+              "--title-extrude": "#d6dfd1",
+              "--header-bg": "rgba(243, 246, 239, 0.92)"
+            }
+          },
+          {
+            id: "river-breeze",
+            name: "수변 물빛 청록",
+            keywords: ["부산화명생태공원", "함께 걷는 하루", "온담컴퍼니", "재충전"],
+            reason: "수변 산책로와 재충전 키워드에 어울리는 청록·미스트 블루 계열입니다.",
+            vars: {
+              "--bg-canvas": "#eff5f6",
+              "--bg-surface": "#ffffff",
+              "--bg-tint": "#dde9ec",
+              "--text-ink": "#182930",
+              "--text-sub": "#374f58",
+              "--accent-heading": "#1b5e7a",
+              "--accent-warm": "#c96e4b",
+              "--btn-bg": "#247c6e",
+              "--btn-hover": "#1b6156",
+              "--btn-ledge": "#12423b",
+              "--btn-text": "#ffffff",
+              "--border-edge": "rgba(24, 41, 48, 0.16)",
+              "--surface-ledge": "#c5d6dc",
+              "--shadow-ambient": "rgba(24, 41, 48, 0.11)",
+              "--title-extrude": "#cfe0e5",
+              "--header-bg": "rgba(239, 245, 246, 0.92)"
+            }
+          },
+          {
+            id: "warm-walk",
+            name: "봄 햇살 테라코타",
+            keywords: ["지역민", "나란히", "소통", "유대감", "함께 걷는 하루"],
+            reason: "동료·지역민과의 유대감과 봄 햇살 분위기에 맞춘 따뜻한 테라코타 조합입니다.",
+            vars: {
+              "--bg-canvas": "#f7f2e4",
+              "--bg-surface": "#fffdf7",
+              "--bg-tint": "#ebe2ca",
+              "--text-ink": "#2b2520",
+              "--text-sub": "#4f463d",
+              "--accent-heading": "#a85338",
+              "--accent-warm": "#267b70",
+              "--btn-bg": "#267b70",
+              "--btn-hover": "#1d6158",
+              "--btn-ledge": "#13433d",
+              "--btn-text": "#ffffff",
+              "--border-edge": "rgba(43, 37, 32, 0.16)",
+              "--surface-ledge": "#d8ceb4",
+              "--shadow-ambient": "rgba(43, 37, 32, 0.11)",
+              "--title-extrude": "#e6dbc0",
+              "--header-bg": "rgba(247, 242, 228, 0.92)"
+            }
+          }
+        ];
+
+        function scorePreset(preset) {
+          var score = 0;
+          var matched = [];
+          preset.keywords.forEach(function (kw) {
+            if (analyzedText.indexOf(kw) !== -1) {
+              score += kw.length;
+              matched.push(kw);
+            }
+          });
+          return { preset: preset, score: score, matched: matched };
+        }
+
+        var scored = palettePresets
+          .map(scorePreset)
+          .sort(function (a, b) {
+            return b.score - a.score;
+          });
+
+        var recommendedPreset = scored[0].preset;
+        var activePresetId = recommendedPreset.id;
+
+        var recoTitleEl = document.getElementById("palette-reco-title");
+        var recoReasonEl = document.getElementById("palette-reco-reason");
+        var keywordsEl = document.getElementById("palette-keywords");
+        var switcherEl = document.getElementById("palette-switcher");
+        var swatchGridEl = document.getElementById("swatch-grid");
+
+        function renderSwatches(preset) {
+          if (!swatchGridEl) return;
+          var items = [
+            { role: "배경 색", hex: preset.vars["--bg-canvas"].toUpperCase() },
+            { role: "제목·강조 색", hex: preset.vars["--accent-heading"].toUpperCase() },
+            { role: "버튼 색", hex: preset.vars["--btn-bg"].toUpperCase() },
+            { role: "본문 색", hex: preset.vars["--text-ink"].toUpperCase() }
+          ];
+          swatchGridEl.innerHTML = items
+            .map(function (item) {
+              return (
+                '<div class="swatch-cube">' +
+                '<span class="swatch-chip-3d" style="background-color:' +
+                item.hex +
+                ';" aria-hidden="true"></span>' +
+                "<div>" +
+                '<span class="swatch-role">' +
+                item.role +
+                "</span>" +
+                '<span class="swatch-hex">' +
+                item.hex +
+                "</span>" +
+                "</div>" +
+                "</div>"
+              );
+            })
+            .join("");
+        }
+
+        function applyPreset(preset) {
+          activePresetId = preset.id;
+          var root = document.documentElement;
+          Object.keys(preset.vars).forEach(function (prop) {
+            root.style.setProperty(prop, preset.vars[prop]);
+          });
+
+          var found = scored.find(function (entry) {
+            return entry.preset.id === preset.id;
+          });
+          var isTop = preset.id === recommendedPreset.id;
+
+          if (recoTitleEl) {
+            recoTitleEl.textContent = isTop
+              ? "본문 분석 맞춤 색상 추천 · 1순위 자동 적용 (" + preset.name + ")"
+              : "본문 분석 맞춤 색상 추천 · 선택 적용 (" + preset.name + ")";
+          }
+          if (recoReasonEl) {
+            recoReasonEl.textContent = preset.reason;
+          }
+          if (keywordsEl && found) {
+            keywordsEl.textContent =
+              "감지된 본문 핵심어: " +
+              (found.matched.length ? found.matched.join(" · ") : "봄 · 워크숍");
+          }
+
+          if (switcherEl) {
+            var btns = switcherEl.querySelectorAll(".palette-choice-btn");
+            btns.forEach(function (btn) {
+              var selected = btn.getAttribute("data-preset") === preset.id;
+              btn.classList.toggle("is-active", selected);
+              btn.setAttribute("aria-pressed", selected ? "true" : "false");
+            });
+          }
+
+          renderSwatches(preset);
+        }
+
+        if (switcherEl) {
+          switcherEl.innerHTML = scored
+            .map(function (entry, idx) {
+              var label = idx === 0 ? "추천 1 · " + entry.preset.name : "추천 " + (idx + 1) + " · " + entry.preset.name;
+              return (
+                '<button type="button" class="palette-choice-btn" data-preset="' +
+                entry.preset.id +
+                '" aria-pressed="false">' +
+                label +
+                "</button>"
+              );
+            })
+            .join("");
+
+          switcherEl.addEventListener("click", function (event) {
+            var target = event.target.closest(".palette-choice-btn");
+            if (!target) return;
+            var id = target.getAttribute("data-preset");
+            var chosen = palettePresets.find(function (p) {
+              return p.id === id;
+            });
+            if (chosen) {
+              applyPreset(chosen);
+            }
+          });
+        }
+
+        applyPreset(recommendedPreset);
+
+        /* 2. 상단 메뉴 및 스크롤 위치 연동 */
+        var menuButton = document.getElementById("mobile-menu-toggle");
+        var mobileDrawer = document.getElementById("mobile-drawer");
+        var navLinks = document.querySelectorAll("[data-nav]");
+        var sections = ["hero", "about", "info", "schedule", "location", "packing", "contact"]
+          .map(function (id) {
+            return document.getElementById(id);
+          })
+          .filter(Boolean);
+
+        function setMenuOpen(open) {
+          if (!menuButton || !mobileDrawer) return;
+          mobileDrawer.classList.toggle("is-open", open);
+          menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+          menuButton.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
+          menuButton.textContent = open ? "닫기" : "메뉴";
+        }
+
+        if (menuButton && mobileDrawer) {
+          menuButton.addEventListener("click", function () {
+            var isOpen = mobileDrawer.classList.contains("is-open");
+            setMenuOpen(!isOpen);
+          });
+        }
+
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            setMenuOpen(false);
+          });
+        });
+
+        function updateActiveNav() {
+          var scrollY = window.scrollY || window.pageYOffset;
+          var headerOffset = 96;
+          var currentId = "hero";
+
+          for (var i = 0; i < sections.length; i++) {
+            var section = sections[i];
+            if (section.offsetTop - headerOffset <= scrollY) {
+              currentId = section.id;
+            }
+          }
+
+          if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 8) {
+            currentId = "contact";
+          }
+
+          navLinks.forEach(function (link) {
+            if (link.getAttribute("data-nav") === currentId) {
+              link.setAttribute("aria-current", "true");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        }
+
+        var ticking = false;
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (!ticking) {
+              window.requestAnimationFrame(function () {
+                updateActiveNav();
+                ticking = false;
+              });
+              ticking = true;
+            }
+          },
+          { passive: true }
+        );
+        updateActiveNav();
+
+        /* 3. 핵심 정보 복사 */
+        var copyBtn = document.getElementById("copy-info-btn");
+        var copyFeedback = document.getElementById("copy-feedback");
+        var feedbackTimer = null;
+
+        var summaryText = [
+          "행사명: 2027 봄 워크숍 '함께 걷는 하루'",
+          "주최: 온담컴퍼니 경영지원팀",
+          "일시: 2027년 4월 16일(금) 09:30~16:00",
+          "장소: 부산화명생태공원",
+          "대상: 온담컴퍼니 전 직원",
+          "문의: 경영지원팀 (연락처 미정)"
+        ].join("\n");
+
+        function showFeedback(message) {
+          if (!copyFeedback) return;
+          copyFeedback.textContent = message;
+          if (feedbackTimer) {
+            clearTimeout(feedbackTimer);
+          }
+          feedbackTimer = setTimeout(function () {
+            copyFeedback.textContent = "";
+          }, 2600);
+        }
+
+        function fallbackCopy(text) {
+          var textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.left = "-9999px";
+          document.body.appendChild(textarea);
+          textarea.select();
+          var success = false;
+          try {
+            success = document.execCommand("copy");
+          } catch (err) {
+            success = false;
+          }
+          document.body.removeChild(textarea);
+          return success;
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard
+                .writeText(summaryText)
+                .then(function () {
+                  showFeedback("행사 정보를 복사했습니다");
+                })
+                .catch(function () {
+                  if (fallbackCopy(summaryText)) {
+                    showFeedback("행사 정보를 복사했습니다");
+                  } else {
+                    showFeedback("복사에 실패했습니다");
+                  }
+                });
+            } else if (fallbackCopy(summaryText)) {
+              showFeedback("행사 정보를 복사했습니다");
+            } else {
+              showFeedback("복사에 실패했습니다");
+            }
+          });
+        }
+        /* 4. 챙겨 오세요 체크 목록 */
+        var packingCheckboxes = document.querySelectorAll(".packing-checkbox");
+        var packingCountEl = document.getElementById("packing-count");
+        var packingStorageKey = "ondam-workshop-2027-packing";
+
+        function loadPackingState() {
+          try {
+            var raw = localStorage.getItem(packingStorageKey);
+            return raw ? JSON.parse(raw) : {};
+          } catch (err) {
+            return {};
+          }
+        }
+
+        function savePackingState(state) {
+          try {
+            localStorage.setItem(packingStorageKey, JSON.stringify(state));
+          } catch (err) {
+            /* 저장소 접근 제한 환경 무시 */
+          }
+        }
+
+        function syncPackingUI() {
+          var checkedCount = 0;
+          var state = {};
+          packingCheckboxes.forEach(function (checkbox) {
+            var label = checkbox.closest(".packing-item-label");
+            var id = checkbox.getAttribute("data-packing-id");
+            if (checkbox.checked) {
+              checkedCount += 1;
+            }
+            if (id) {
+              state[id] = checkbox.checked;
+            }
+            if (label) {
+              label.classList.toggle("is-checked", checkbox.checked);
+            }
+          });
+          if (packingCountEl) {
+            packingCountEl.textContent = checkedCount + " / " + packingCheckboxes.length + " 확인";
+          }
+          savePackingState(state);
+        }
+
+        if (packingCheckboxes.length) {
+          var savedState = loadPackingState();
+          packingCheckboxes.forEach(function (checkbox) {
+            var id = checkbox.getAttribute("data-packing-id");
+            if (id && savedState[id]) {
+              checkbox.checked = true;
+            }
+            checkbox.addEventListener("change", syncPackingUI);
+          });
+          syncPackingUI();
+        }
+      })();
+    </script>
+  </body>
+</html>
